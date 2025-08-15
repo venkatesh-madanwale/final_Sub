@@ -1,0 +1,30 @@
+Vue:
+npm run dev
+
+
+React:
+npm start
+
+
+Nest:
+npm run start auth
+npm run start user
+npm run start products
+npm run start category
+npm run start cart
+npm run start payment
+
+
+paypal
+
+4032030150028752
+10/2030
+576
+
+address:
+
+135 Hillcrest Ave
+Southampton
+New York
+11968
+(631) 204-0863
